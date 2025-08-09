@@ -1,0 +1,63 @@
+name: flutter_starter
+description: A comprehensive Flutter starter template with project structure, DI setup (GetIt), BLoC pattern, Freezed, theme, and navigation.
+
+# The following defines the brick repository url.
+# Uncomment and update the following line before publishing the brick.
+# repository: https://github.com/my_org/my_repo
+
+# The following defines the version and build number for your brick.
+# A version number is three numbers separated by dots, like 1.2.34
+# followed by an optional build number (separated by a +).
+version: 0.1.0+1
+
+# The following defines the environment for the current brick.
+# It includes the version of mason that the brick requires.
+environment:
+  mason: ">=0.1.0-dev.1 <1.0.0"
+
+# Variables specify dynamic values that your brick depends on.
+# Zero or more variables can be specified for a given brick.
+# Each variable has:
+#  * a type (string, number, boolean, enum, array, or list)
+#  * an optional short description
+#  * an optional default value
+#  * an optional list of default values (array only)
+#  * an optional prompt phrase used when asking for the variable
+#  * a list of values (enums only)
+#  * an optional separator (list only)
+vars:
+  project_name:
+    type: string
+    description: The name of the Flutter project
+    default: my_app
+    prompt: What is your project name?
+  
+  feature_name:
+    type: string
+    description: The name of the initial feature
+    default: auth
+    prompt: What is your initial feature name?
+  
+  organization:
+    type: string
+    description: The organization identifier (e.g., com.example)
+    default: com.example
+    prompt: What is your organization identifier?
+  
+  description:
+    type: string
+    description: A brief description of the project
+    default: A new Flutter project
+    prompt: What is your project description?
+  
+  include_tests:
+    type: boolean
+    description: Include test structure and sample tests
+    default: true
+    prompt: Include test structure?
+  
+  theme_name:
+    type: string
+    description: The name for the app theme
+    default: AppTheme
+    prompt: What should the theme class be called?
